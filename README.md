@@ -29,9 +29,9 @@
 ## About Me
 I am passionate about programming languages and software engineering. With a Full Stack Programmer background, I focus on backend systems (Go, Java/Spring Boot, RPC, Microservices), desktop applications (.NET Desktop for domestic and international DCS platforms, as well as Java Swing), and clean frontend interfaces (Vue, Next.js). Comfortable working independently or as part of a team, upholding OOP principles, clean code, and well-maintained CI/CD pipelines.
 
-- Current: Senior Developer — PT Navios Evolusi Solusindo
-- Previous: Senior Backend Developer — PT Tokoonderdil Karya Utama
-- R&D Engineer — PT INKOMBIZZ
+- **2026 – Present:** Senior Developer — PT Navios Evolusi Solusindo
+- **2024 – 2026:** Senior Backend Developer — PT Tokoonderdil Karya Utama
+- **2015 – 2024:** Tech Lead Engineer — PT INKOMBIZZ
 
 ## Core Competencies
 - Backend: Go, Java, RPC, Microservices
