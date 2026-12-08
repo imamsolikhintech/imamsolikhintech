@@ -3,54 +3,58 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go" alt="Go" height="40"/>
   <img src="https://skillicons.dev/icons?i=java" alt="Java" height="40"/>
+  <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" height="40"/>
   <img src="https://skillicons.dev/icons?i=php" alt="PHP" height="40"/>
   <img src="https://skillicons.dev/icons?i=python" alt="Python" height="40"/>
   <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="40"/>
   <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" height="40"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" height="40"/>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="40"/>
   <img src="https://skillicons.dev/icons?i=rabbitmq" alt="RabbitMQ" height="40"/>
   <img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="40"/>
 </p>
-</p>
 <p align="center">
-  Berpengalaman membangun microservices, API terukur, dan sistem otomasi CI/CD.
-  Berorientasi pada kualitas, keamanan, dan kecepatan delivery.
-  <br/>
-  <a href="https://www.linkedin.com/in/imam-solikhin-9670a0135" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Imam%20Solikhin-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
-  </a>
+  Experienced in building microservices, scalable APIs, domestic &amp; international Departure Control Systems (DCS), and CI/CD automation.
+  Focused on software quality, security, and fast delivery.
 </p>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Imam%20Solikhin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imam-solikhin-9670a0135)
+
+</div>
 
 ---
 
-## Tentang Saya
-Saya antusias dengan bahasa pemrograman dan pengembangan software. Berbekal latar belakang FullStack Programmer, saya fokus pada backend (Go, Java/Spring Boot, RPC, Microservices) dan mampu membangun frontend yang rapi (Vue/Nuxt). Nyaman bekerja mandiri maupun sebagai bagian dari tim, dengan praktik OOP, clean code, dan pipeline CI/CD yang terjaga.
+## About Me
+I am passionate about programming languages and software engineering. With a Full Stack Programmer background, I focus on backend systems (Go, Java/Spring Boot, RPC, Microservices), desktop applications (.NET Desktop for domestic and international DCS platforms, as well as Java Swing), and clean frontend interfaces (Vue, Next.js). Comfortable working independently or as part of a team, upholding OOP principles, clean code, and well-maintained CI/CD pipelines.
 
-- Saat ini: Senior Developer — PT Navios Evolusi Solusindo
-- Sebelumnya: Senior Backend Developer — PT Tokoonderdil Karya Utama
+- Current: Senior Developer — PT Navios Evolusi Solusindo
+- Previous: Senior Backend Developer — PT Tokoonderdil Karya Utama
 - R&D Engineer — PT INKOMBIZZ
 
-## Kompetensi Utama
+## Core Competencies
 - Backend: Go, Java, RPC, Microservices
-- Frontend: Vue.js/Nuxt.js, Java Swing
+- Frontend & Desktop: Vue.js, Next.js, .NET Desktop (Domestic & International DCS), Java Swing
 - DevOps & CI/CD: Docker, Jenkins, GitLab, Maven
-- Database: PostgreSQL, MySQL, Redis
+- Databases: PostgreSQL, MySQL, Redis
 - Web: PHP/Laravel/Lumen, Node.js, Python
-- Praktik: OOP, Clean Code, Testing, Pipeline Otomatis
-- Ops & Infra: Linux Server, Load Balancer
+- Practices: OOP, Clean Code, Testing, Automated Pipelines
+- Ops & Infrastructure: Linux Servers, Load Balancers
 - Messaging & Streaming: RabbitMQ, Kafka
-- Framework: Spring Boot, Struts 2, CodeIgniter 3, Flask, Gin (Go)
+- Frameworks: Spring Boot, Struts 2, CodeIgniter 3, Flask, Gin (Go)
 
-## Teknologi
+## Tech Stack
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
@@ -59,16 +63,16 @@ Saya antusias dengan bahasa pemrograman dan pengembangan software. Berbekal lata
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-## Statistik GitLab
+## GitLab Stats
 [![GitLab Profile](https://img.shields.io/badge/GitLab-imamsolikhin-330F63?style=for-the-badge&logo=gitlab)](https://gitlab.com/imamsolikhin)
 
-## Pendidikan
-- Universitas Esa Unggul — S1 Ilmu Komputer (2014–2019)
+## Education
+- Universitas Esa Unggul — Bachelor's Degree in Computer Science (2014–2019)
 
-## Kontak
+## Contact
 - LinkedIn: [Imam Solikhin](https://www.linkedin.com/in/imam-solikhin-9670a0135)
-- Terbuka untuk kolaborasi remote/freelance dan proyek backend/CI/CD.
+- Open to remote/freelance collaborations and backend, desktop, or CI/CD engineering projects.
 
 ---
 
-Jika Anda tertarik berdiskusi atau bekerja sama, silakan hubungi saya melalui LinkedIn. Terima kasih!
+If you are interested in discussing opportunities or collaborating, feel free to reach out via LinkedIn. Thank you!
